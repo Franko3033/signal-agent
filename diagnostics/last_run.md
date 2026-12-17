@@ -1,5 +1,5 @@
-# Oxirgi sessiya: 🇬🇧 London sessiyasi (ochilish 13:00)
-Vaqt: 03.12.2026 14:25 (Toshkent)
+# Oxirgi sessiya: 🇺🇸 New York sessiyasi (ochilish 18:00)
+Vaqt: 17.12.2026 19:25 (Toshkent)
 
 ## Voronka
 - 3. kuzatuvga olingan coinlar: 0
